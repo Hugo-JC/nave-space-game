@@ -1,0 +1,16 @@
+{
+  "name": "core-breach-lan",
+  "version": "2.0.0",
+  "private": true,
+  "description": "CORE BREACH local co-op server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
